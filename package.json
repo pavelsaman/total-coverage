@@ -39,7 +39,7 @@
     "@types/n-readlines": "^3.0.0",
     "@types/node": "^26.6.6",
     "tsx": "^4.23.15",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "dependencies": {
     "n-readlines": "^3.4.1"
